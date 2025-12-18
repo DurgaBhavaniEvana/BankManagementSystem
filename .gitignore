@@ -1,0 +1,21 @@
+# Eclipse specific files
+.classpath
+.project
+.settings/
+
+# Compiled output
+/bin/
+target/
+
+# Java class files
+*.class
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database drivers (DON'T upload jars)
+*.jar
